@@ -32,11 +32,10 @@ function Products() {
         setCategories(categoryRes.data);
 
       } catch (err) {
-
-        setError("Failed to load products.");
+        console.error(err);
+        setError("Failed to load products. Please refresh the page.");
 
       } finally {
-
         setLoading(false);
 
       }

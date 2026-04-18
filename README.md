@@ -165,7 +165,7 @@ The project assumes that the **FakeStore API remains available and returns valid
 ### Clone the repository
 
 ```
-git clone https://github.com/
+git clone https://github.com/shubhdp/E-commerce-Product-Explorer.git
 ```
 
 ### Install dependencies
@@ -193,7 +193,7 @@ http://localhost:5173
 The application is deployed using **Vercel**.
 
 Live Application:
-https://
+https://e-commerce-product-explorer.vercel.app
 
 ---
 
